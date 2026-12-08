@@ -1,0 +1,14 @@
+# Environment and caches
+venv/
+__pycache__/
+*.pyc
+*.log
+
+# Documents and everything generated from them (index, datasets, adapter, results)
+spanish_pdfs/
+*.pdf
+artifacts/
+
+# Local-only dataset, not part of the repository
+qa_source/
+build_from_qa.py
